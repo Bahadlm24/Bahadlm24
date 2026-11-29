@@ -1,11 +1,7 @@
-<!-- Header -->
+<!-- Animated 3D hero (pure SVG + CSS: GitHub strips JavaScript) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:6366f1&height=220&section=header&text=Bahad%C4%B1r%20Perveli&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Enterprise%20CRM%20%C2%B7%20Istanbul&descSize=18&descAlignY=58&animation=fadeIn" alt="Bahadır Perveli — Software Developer" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://bahadlm24.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=C%23+%C2%B7+.NET+%C2%B7+Microsoft+Dynamics+CRM;Building+enterprise+CRM+solutions+end-to-end;SQL+Server+%C2%B7+SSRS+%C2%B7+Web+API+%C2%B7+RabbitMQ;Currently+%40+Sinpa%C5%9F+Yap%C4%B1+Tasarruf+Sand%C4%B1%C4%9F%C4%B1" alt="Typing roles">
+  <a href="https://bahadlm24.github.io" title="Open the interactive 3D version">
+    <img src="./assets/hero.svg" alt="Bahadır Perveli — Software Developer · C# · .NET · Dynamics CRM" width="100%">
   </a>
 </p>
 
@@ -15,7 +11,9 @@
   <a href="mailto:bahadirperveli01@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+<p align="center"><sub>✨ The <a href="https://bahadlm24.github.io">live site</a> follows your mouse and morphs in 3D as you scroll.</sub></p>
+
+<p align="center"><img src="./assets/dev-jump.svg" alt="A developer character jumps in and waves" width="100%"></p>
 
 ### 👨‍💻 About me
 
@@ -63,6 +61,8 @@ public sealed class BahadirPerveli : SoftwareDeveloper
 
 ### 🧭 Experience
 
+<p align="center"><img src="./assets/dev-coffee.svg" alt="The developer character sips coffee next to a 2019 → 2026 timeline" width="100%"></p>
+
 | When | Role | Highlights |
 |---|---|---|
 | **2026 → now** | Associate Software Dev. Specialist · **Sinpaş YTS** | Dynamics CRM plug-ins, .NET Web API, SSRS, RabbitMQ, CI/CD |
@@ -74,6 +74,8 @@ public sealed class BahadirPerveli : SoftwareDeveloper
 ---
 
 ### 🚀 Featured projects
+
+<p align="center"><img src="./assets/dev-laptop.svg" alt="The developer character codes on a laptop while project names cycle on screen" width="100%"></p>
 
 <table>
   <tr>
@@ -89,6 +91,9 @@ public sealed class BahadirPerveli : SoftwareDeveloper
     </td>
   </tr>
   <tr>
+    <td colspan="2" align="center"><img src="./assets/dev-drive-1.svg" alt="The character drives to the next project" width="100%"></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>💰 <a href="https://github.com/Bahadlm24/Finans-Takip">Finans Takip</a></h4>
       Personal finance tracker — income, expenses, loans, savings goals, trends and saving tips.<br><br>
@@ -99,6 +104,9 @@ public sealed class BahadirPerveli : SoftwareDeveloper
       Appointments, customers, tasks and revenue tracking for hair &amp; barber salons.<br><br>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white" alt="Express">
     </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="./assets/dev-drive-2.svg" alt="The character drives to the next project" width="100%"></td>
   </tr>
   <tr>
     <td width="50%" valign="top">

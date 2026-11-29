@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" role="img" aria-label="Animated developer character sipping coffee">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1716"/><stop offset="1" stop-color="#0f1226"/></linearGradient>
+  <clipPath id="cc"><rect width="820" height="250" rx="18"/></clipPath>
+  <filter id="sb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<style>
+  *{transform-box:fill-box}
+  .eyes{animation:eyeblink 4.5s infinite;transform-origin:50% 50%}
+  @keyframes eyeblink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+  .st{animation:steam 2.4s ease-in-out infinite}.st2{animation-delay:1.2s}
+  @keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
+  
+  .sip{animation:sip 5s ease-in-out infinite;transform-origin:50% 4%}
+  @keyframes sip{0%,20%{transform:rotate(0)}35%,60%{transform:rotate(138deg)}75%,100%{transform:rotate(0)}}
+  .headtilt{animation:tilt 5s ease-in-out infinite;transform-origin:50% 100%}
+  @keyframes tilt{0%,25%,75%,100%{transform:none}38%,58%{transform:rotate(3deg)}}
+  .hand1{animation:spin 6s linear infinite;transform-origin:50% 100%}.hand2{animation:spin 60s linear infinite;transform-origin:0% 50%}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .think{opacity:0;animation:think 5s infinite}
+  @keyframes think{0%,30%{opacity:0;transform:translateY(6px)}40%,65%{opacity:1;transform:none}75%,100%{opacity:0}}
+  .tl{stroke-dasharray:240;stroke-dashoffset:240;animation:draw 6s ease-in-out infinite}
+  @keyframes draw{0%{stroke-dashoffset:240}40%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-240}}
+</style>
+<g clip-path="url(#cc)" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="820" height="250" fill="url(#cbg)"/>
+  <circle cx="615.0" cy="50.0" r="90" fill="#0f766e" opacity=".35" filter="url(#sb)"/>
+  <circle cx="164.0" cy="225.0" r="80" fill="#6366f1" opacity=".3" filter="url(#sb)"/>
+  
+  <line x1="0" y1="215" x2="820" y2="215" stroke="#2dd4bf" stroke-opacity=".35"/>
+  <g transform="translate(250,215)">
+    <g class="headtilt">
+      <rect x="-14" y="-46" width="11" height="40" rx="5" fill="#1e293b"/>
+      <rect x="3" y="-46" width="11" height="40" rx="5" fill="#1e293b"/>
+      <rect x="-17" y="-8" width="16" height="8" rx="4" fill="#0f172a"/>
+      <rect x="1" y="-8" width="16" height="8" rx="4" fill="#0f172a"/>
+      <g class="armL"><rect x="-34" y="-102" width="12" height="44" rx="6" fill="#0b5f59"/><circle cx="-28" cy="-56" r="6" fill="#f1c7a3"/></g>
+      <rect x="-24" y="-108" width="48" height="66" rx="16" fill="#0f766e"/>
+      <path d="M-10,-108 L0,-94 L10,-108" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" fill="none"/>
+      <text x="0" y="-66" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" fill-opacity=".85">{BP}</text>
+      <g class="armR sip"><g transform="translate(16,-62)"><g class="steam" stroke="#cbd5e1" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7">
+        <path class="st st1" d="M4,-6 q-4,-6 0,-12 q4,-6 0,-12"/>
+        <path class="st st2" d="M11,-6 q-4,-6 0,-12 q4,-6 0,-12"/></g><g><rect x="0" y="0" width="16" height="18" rx="3" fill="#f8fafc"/>
+      <path d="M16,4 h4 a4,4 0 0 1 0,9 h-4" stroke="#f8fafc" stroke-width="3" fill="none"/>
+      <rect x="0" y="5" width="16" height="4" fill="#6366f1"/></g></g><rect x="22" y="-102" width="12" height="44" rx="6" fill="#0b5f59"/><circle cx="28" cy="-56" r="6" fill="#f1c7a3"/></g>
+      <g transform="translate(0,-132)"><g class="head">
+      <circle r="23" fill="#f1c7a3"/>
+      <path d="M-24,-4 C-26,-26 -6,-34 6,-30 C18,-34 30,-20 24,-4 C20,-14 12,-18 2,-16 C-8,-20 -18,-14 -24,-4Z" fill="#2a1d17"/>
+      <g class="eyes"><circle cx="-7" cy="-2" r="2.3" fill="#1f2937"/><circle cx="7" cy="-2" r="2.3" fill="#1f2937"/></g>
+      <path d="M-6,8 Q0,13 6,8" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="-13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/><circle cx="13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/>
+    </g></g></g>
+  </g>
+  <g transform="translate(560,95)">
+    <circle r="44" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".2"/>
+    <g class="clock"><line class="hand1" x1="0" y1="0" x2="0" y2="-30" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+    <line class="hand2" x1="0" y1="0" x2="20" y2="0" stroke="#818cf8" stroke-width="4" stroke-linecap="round"/></g>
+    <circle r="4" fill="#fff"/>
+  </g>
+  <g transform="translate(300,52)"><g class="think">
+    <rect width="190" height="44" rx="22" fill="#ffffff"/><text x="95" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">2019 → 2026 ☕ x ∞</text>
+  </g></g>
+  <path class="tl" d="M470,200 C540,200 560,170 620,170 S700,150 790,150" stroke="#2dd4bf" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#94a3b8"><text x="470" y="222">2019</text><text x="610" y="192">2023</text><text x="755" y="172">2026</text></g>
+  <text x="24" y="38" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#2dd4bf" opacity=".8">// coffee break between 7 years of CRM work</text>
+</g>
+<rect x=".5" y=".5" width="819" height="249" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>

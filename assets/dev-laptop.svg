@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" role="img" aria-label="Animated developer character coding on a laptop">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1716"/><stop offset="1" stop-color="#0f1226"/></linearGradient>
+  <clipPath id="cc"><rect width="820" height="270" rx="18"/></clipPath>
+  <filter id="sb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<style>
+  *{transform-box:fill-box}
+  .eyes{animation:eyeblink 4.5s infinite;transform-origin:50% 50%}
+  @keyframes eyeblink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+  .st{animation:steam 2.4s ease-in-out infinite}.st2{animation-delay:1.2s}
+  @keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
+  
+  .typeL{animation:typeL .28s ease-in-out infinite alternate;transform-origin:50% 0%}
+  .typeR{animation:typeR .21s ease-in-out infinite alternate;transform-origin:50% 0%}
+  @keyframes typeL{to{transform:translateY(5px)}}
+  @keyframes typeR{to{transform:translateY(5px)}}
+  .nod{animation:nod 1.6s ease-in-out infinite;transform-origin:50% 100%}
+  @keyframes nod{50%{transform:translateY(2px) rotate(2deg)}}
+  .proj{opacity:0;animation:proj 18s infinite}
+  @keyframes proj{0%{opacity:0;transform:translateX(-10px)}2%,13.7%{opacity:1;transform:none}15.7%,100%{opacity:0}}
+  .ln{stroke-dasharray:200;stroke-dashoffset:200;animation:ln 3s linear infinite}
+  @keyframes ln{0%{stroke-dashoffset:200}60%,100%{stroke-dashoffset:0}}
+  .ok{opacity:0;animation:ok 3s infinite}
+  @keyframes ok{0%,70%{opacity:0;transform:scale(.6)}78%,95%{opacity:1;transform:none}100%{opacity:0}}
+  .glowS{animation:glowS 2s ease-in-out infinite}@keyframes glowS{50%{opacity:.55}}
+</style>
+<g clip-path="url(#cc)" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="820" height="270" fill="url(#cbg)"/>
+  <circle cx="615.0" cy="54.0" r="90" fill="#0f766e" opacity=".35" filter="url(#sb)"/>
+  <circle cx="164.0" cy="243.0" r="80" fill="#6366f1" opacity=".3" filter="url(#sb)"/>
+  
+  <text x="24" y="38" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#2dd4bf" opacity=".8">// shipping projects, one commit at a time</text>
+  <!-- monitor -->
+  <g transform="translate(440,40)">
+    <rect width="340" height="170" rx="12" fill="#0b1020" stroke="#ffffff" stroke-opacity=".15"/>
+    <rect class="glowS" width="340" height="170" rx="12" fill="#0f766e" opacity=".12"/>
+    <circle cx="316" cy="22" r="5" fill="#f87171"/><circle cx="300" cy="22" r="5" fill="#fbbf24"/><circle cx="284" cy="22" r="5" fill="#34d399"/>
+    <text class="proj" style="animation-delay:0s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ b2b-sales-copilot</text><text class="proj" style="animation-delay:3s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ OpenXrm</text><text class="proj" style="animation-delay:6s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ Finans-Takip</text><text class="proj" style="animation-delay:9s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ takip-uygulamasi</text><text class="proj" style="animation-delay:12s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ job-bot</text><text class="proj" style="animation-delay:15s" x="16" y="30" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2dd4bf">~/ bahadlm24.github.io</text>
+    <line class="ln" style="animation-delay:0.00s" x1="16" y1="56" x2="166" y2="56" stroke="#818cf8" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/><line class="ln" style="animation-delay:0.35s" x1="30" y1="76" x2="140" y2="76" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/><line class="ln" style="animation-delay:0.70s" x1="44" y1="96" x2="224" y2="96" stroke="#f8fafc" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/><line class="ln" style="animation-delay:1.05s" x1="16" y1="116" x2="106" y2="116" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/><line class="ln" style="animation-delay:1.40s" x1="30" y1="136" x2="170" y2="136" stroke="#818cf8" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/>
+    <g transform="translate(250,120)"><g class="ok"><rect width="78" height="30" rx="15" fill="#22c55e"/><text x="39" y="20" text-anchor="middle" font-size="13" font-weight="800" fill="#052e16">✓ build</text></g></g>
+    <rect x="150" y="170" width="40" height="22" fill="#1e293b"/><rect x="120" y="190" width="100" height="8" rx="4" fill="#1e293b"/>
+  </g>
+  <!-- desk -->
+  <rect x="40" y="200" width="380" height="12" rx="6" fill="#334155"/>
+  <rect x="60" y="212" width="10" height="60" fill="#334155"/><rect x="390" y="212" width="10" height="60" fill="#334155"/>
+  <g transform="translate(330,182)"><g class="steam" stroke="#cbd5e1" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7">
+        <path class="st st1" d="M4,-6 q-4,-6 0,-12 q4,-6 0,-12"/>
+        <path class="st st2" d="M11,-6 q-4,-6 0,-12 q4,-6 0,-12"/></g><g><rect x="0" y="0" width="16" height="18" rx="3" fill="#f8fafc"/>
+      <path d="M16,4 h4 a4,4 0 0 1 0,9 h-4" stroke="#f8fafc" stroke-width="3" fill="none"/>
+      <rect x="0" y="5" width="16" height="4" fill="#6366f1"/></g></g>
+  <!-- character seated behind laptop -->
+  <g transform="translate(200,200)">
+    <g class="nod">
+      <rect x="-24" y="-108" width="48" height="70" rx="16" fill="#0f766e"/>
+      <text x="0" y="-62" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" fill-opacity=".85">{BP}</text>
+      <g transform="translate(0,-132)"><g class="head">
+      <circle r="23" fill="#f1c7a3"/>
+      <path d="M-24,-4 C-26,-26 -6,-34 6,-30 C18,-34 30,-20 24,-4 C20,-14 12,-18 2,-16 C-8,-20 -18,-14 -24,-4Z" fill="#2a1d17"/>
+      <g class="eyes"><circle cx="-7" cy="-2" r="2.3" fill="#1f2937"/><circle cx="7" cy="-2" r="2.3" fill="#1f2937"/></g>
+      <path d="M-6,8 Q0,13 6,8" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="-13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/><circle cx="13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/>
+    </g></g>
+    </g>
+    <g class="typeL"><rect x="-36" y="-100" width="12" height="36" rx="6" fill="#0b5f59"/></g>
+    <g class="typeR"><rect x="24" y="-100" width="12" height="36" rx="6" fill="#0b5f59"/></g>
+    <!-- laptop (back side facing viewer) -->
+    <path d="M-58,-6 L58,-6 L66,0 L-66,0Z" fill="#94a3b8"/>
+    <rect x="-54" y="-76" width="108" height="70" rx="6" fill="#cbd5e1"/>
+    <circle cx="0" cy="-41" r="9" fill="#0f766e"/><text x="0" y="-37" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">BP</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="819" height="269" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>

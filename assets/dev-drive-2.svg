@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 170" width="820" height="170" role="img" aria-label="Animated developer character driving to the next project">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1716"/><stop offset="1" stop-color="#0f1226"/></linearGradient>
+  <clipPath id="cc"><rect width="820" height="170" rx="18"/></clipPath>
+  <filter id="sb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<style>
+  *{transform-box:fill-box}
+  .eyes{animation:eyeblink 4.5s infinite;transform-origin:50% 50%}
+  @keyframes eyeblink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+  .st{animation:steam 2.4s ease-in-out infinite}.st2{animation-delay:1.2s}
+  @keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
+  
+  .car{animation:drive 9s cubic-bezier(.45,0,.55,1) infinite}
+  @keyframes drive{0%{transform:translateX(-200px)}45%,55%{transform:translateX(330px)}100%{transform:translateX(1000px)}}
+  .bounce{animation:bounce .35s ease-in-out infinite alternate}
+  @keyframes bounce{to{transform:translateY(-2px)}}
+  .wheel{animation:spin .5s linear infinite;transform-origin:center}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .dash{animation:dash 1s linear infinite}
+  @keyframes dash{to{transform:translateX(-60px)}}
+  .puff{opacity:0;animation:puff 1.2s ease-out infinite}
+  .puff:nth-of-type(2){animation-delay:.4s}.puff:nth-of-type(3){animation-delay:.8s}
+  @keyframes puff{0%{opacity:.6;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(-30px,-12px) scale(1.6)}}
+  .hi{opacity:0;animation:hi 9s infinite}
+  @keyframes hi{0%,40%{opacity:0;transform:translateY(6px)}46%,56%{opacity:1;transform:none}62%,100%{opacity:0}}
+</style>
+<g clip-path="url(#cc)" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="820" height="170" fill="url(#cbg)"/>
+  <circle cx="615.0" cy="34.0" r="90" fill="#0f766e" opacity=".35" filter="url(#sb)"/>
+  <circle cx="164.0" cy="153.0" r="80" fill="#6366f1" opacity=".3" filter="url(#sb)"/>
+  
+  <g transform="translate(130,70)"><rect x="-3" y="10" width="6" height="56" fill="#64748b"/>
+        <rect x="-70" y="-14" width="140" height="30" rx="8" fill="#f472b6"/><text y="6" text-anchor="middle" font-size="13" font-weight="800" fill="#0b1020">Salon Takip</text></g><g transform="translate(430,70)"><rect x="-3" y="10" width="6" height="56" fill="#64748b"/>
+        <rect x="-70" y="-14" width="140" height="30" rx="8" fill="#2dd4bf"/><text y="6" text-anchor="middle" font-size="13" font-weight="800" fill="#0b1020">Job Bot</text></g><g transform="translate(700,70)"><rect x="-3" y="10" width="6" height="56" fill="#64748b"/>
+        <rect x="-70" y="-14" width="140" height="30" rx="8" fill="#818cf8"/><text y="6" text-anchor="middle" font-size="13" font-weight="800" fill="#0b1020">Website</text></g>
+  <rect x="0" y="128" width="820" height="42" fill="#1e293b"/>
+  <g class="dash"><rect x="0" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="60" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="120" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="180" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="240" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="300" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="360" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="420" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="480" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="540" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="600" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="660" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="720" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="780" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="840" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/><rect x="900" y="147" width="30" height="4" rx="2" fill="#fbbf24" opacity=".8"/></g>
+  <g class="car"><g transform="translate(0,122)"><g class="bounce">
+      <g fill="#cbd5e1"><circle class="puff" cx="-74" cy="-10" r="6"/><circle class="puff" cx="-74" cy="-10" r="6"/><circle class="puff" cx="-74" cy="-10" r="6"/></g>
+      <path d="M-70,-12 L-66,-34 Q-60,-44 -46,-44 L10,-44 Q24,-44 34,-34 L52,-30 Q70,-28 72,-14 L72,-6 L-70,-6Z" fill="#6366f1"/>
+      <g transform="translate(-16,-55) scale(.5)"><g class="head">
+      <circle r="23" fill="#f1c7a3"/>
+      <path d="M-24,-4 C-26,-26 -6,-34 6,-30 C18,-34 30,-20 24,-4 C20,-14 12,-18 2,-16 C-8,-20 -18,-14 -24,-4Z" fill="#2a1d17"/>
+      <g class="eyes"><circle cx="-7" cy="-2" r="2.3" fill="#1f2937"/><circle cx="7" cy="-2" r="2.3" fill="#1f2937"/></g>
+      <path d="M-6,8 Q0,13 6,8" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="-13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/><circle cx="13" cy="5" r="3.5" fill="#fb7185" opacity=".35"/>
+    </g></g>
+      <path d="M-40,-42 L-34,-62 Q-30,-68 -20,-68 L6,-68 Q14,-68 20,-60 L30,-42Z" fill="#c7d2fe" fill-opacity=".28" stroke="#c7d2fe" stroke-opacity=".8" stroke-width="2"/>
+      <rect x="2" y="-66" width="4" height="24" fill="#6366f1"/>
+      <rect x="60" y="-26" width="10" height="6" rx="3" fill="#fde68a"/>
+      <g transform="translate(-42,-6)"><g class="wheel"><circle r="13" fill="#0f172a"/><rect x="-1.5" y="-12" width="3" height="10" fill="#94a3b8"/></g><circle r="5" fill="#94a3b8"/></g>
+      <g transform="translate(46,-6)"><g class="wheel"><circle r="13" fill="#0f172a"/><rect x="-1.5" y="-12" width="3" height="10" fill="#94a3b8"/></g><circle r="5" fill="#94a3b8"/></g>
+      <g transform="translate(-10,-110)"><g class="hi"><rect x="-6" width="150" height="30" rx="15" fill="#ffffff"/><text x="69" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">next project →</text></g></g>
+    </g></g></g>
+</g>
+<rect x=".5" y=".5" width="819" height="169" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>
